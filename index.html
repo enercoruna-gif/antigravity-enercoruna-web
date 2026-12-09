@@ -3,163 +3,305 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Ener Coruña - Software propio y webs en A Coruña</title>
-  <meta name="description" content="Ener Coruña: creadores de Obra Clara, Nivela y Atiempo, y diseño web de alto rendimiento en A Coruña.">
+  <title>Ener Coruña · Software para reformistas y oficios</title>
+  <meta name="description" content="Software para reformistas y oficios, hecho a mano en A Coruña: Obra Clara, Atiempo, Nivela, Presupuestador y MetroObra. También hacemos webs a medida.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;600;700&family=Public+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <div id="stage-loader" aria-hidden="true">
-    <span class="loader-word">Ener Coruña</span>
+    <img src="assets/brand/ener-mark-light.svg" alt="" width="44" height="44">
   </div>
 
-  <!-- Hidden at p=0, reveals minimal bar-free corner anchors once scrolling begins -->
+  <!-- Header limpio inspirado en enercoruna.com (se muestra al iniciar el scroll) -->
   <header id="corner-header" class="corner-header" inert>
-    <a href="#top" id="brand-home" class="brand-mark" data-qa-label="brand-mark">Ener Coruña</a>
+    <a href="#top" id="brand-home" class="brand-lockup" aria-label="Ener Coruña inicio">
+      <img src="assets/brand/ener-lockup-light.svg" alt="Ener Coruña" height="26">
+    </a>
+    <nav class="header-links" aria-label="Secciones">
+      <button type="button" class="nav-jump" data-jump="0.26">Obra Clara</button>
+      <button type="button" class="nav-jump" data-jump="0.48">Atiempo</button>
+      <button type="button" class="nav-jump" data-jump="0.69">Nivela y apps</button>
+      <button type="button" class="nav-jump" data-jump="0.93">Webs y precios</button>
+    </nav>
     <div class="header-actions">
-      <a href="https://seguimiento.enercoruna.com" target="_blank" rel="noopener" class="btn btn-ghost" data-qa-label="nav-demo">Demo Obra Clara</a>
-      <button type="button" class="btn btn-solid" data-open-modal="acceso" data-topic="Revisión web y SEO local" data-qa-label="nav-contact">Hablar con el equipo</button>
+      <a href="https://www.enercoruna.com/webs-de-ejemplo" target="_blank" rel="noopener" class="btn btn-outline">Las 17 demos</a>
+      <button type="button" class="btn btn-dark" data-open-modal="contacto" data-topic="Consulta general">Escríbenos</button>
     </div>
   </header>
 
-  <main id="stage" aria-label="Recorrido visual de Ener Coruña">
+  <main id="stage" aria-label="Ener Coruña experiencia parallax">
     <div id="canvas-169" class="canvas-169">
 
-      <!-- SCENE 1: OPENING COVER - ENER CORUÑA (Torre de Hércules Z-Sandwiched) -->
-      <section class="scene" id="scene-1" aria-label="Portada Ener Coruña">
-        <img class="layer z-scene" id="s1-scene" src="assets/layers/s1-scene-3840.webp" alt="Costa atlántica de A Coruña al amanecer" fetchpriority="high">
-        <h1 class="cover-title" id="cover-title" data-qa-label="cover-title">ENER CORUÑA</h1>
-        <img class="layer z-mid" id="s1-mid" src="assets/layers/s1-mid-3840.webp" alt="Torre de Hércules en primer plano" fetchpriority="high">
-        <img class="layer z-near" id="s1-near" src="assets/layers/s1-near-3840.webp" alt="" aria-hidden="true" fetchpriority="high">
+      <!-- ==================== ESCENA 1: PORTADA HERO (0.00 -> 0.22) ==================== -->
+      <section class="scene scene-paper" id="scene-1" aria-label="Portada Ener Coruña">
+        <!-- z-scene: plano arquitectónico suave en papel cálido #F7F5F0 + costa muy sutil -->
+        <div class="layer z-scene paper-grid" id="s1-scene">
+          <img class="paper-photo-tint" src="assets/layers/s1-scene-3840.webp" alt="" aria-hidden="true">
+        </div>
+
+        <!-- z-mid: abanico 3D de pantallas reales de Ener Coruña (inspirado en el hero de enercoruna.com) -->
+        <div class="layer z-mid hero-showcase" id="s1-mid">
+          <div class="phone-fan">
+            <div class="phone-card phone-back-2"><img src="assets/brand/nivela.webp" alt="Nivela"></div>
+            <div class="phone-card phone-back-1"><img src="assets/brand/atiempo.webp" alt="Atiempo"></div>
+            <div class="phone-card phone-front">
+              <div class="phone-notch"></div>
+              <img src="assets/brand/obra-clara.webp" alt="Obra Clara en el móvil">
+            </div>
+          </div>
+        </div>
+
+        <!-- z-near: tarjeta flotante Extra nº 04 (+120,00 € aprobado por WhatsApp) en primer plano -->
+        <div class="layer z-near hero-near" id="s1-near">
+          <div class="extra-pill">
+            <img class="extra-thumb" src="assets/brand/foto-extra-electricidad.webp" alt="Extra de electricidad en cocina">
+            <div class="extra-info">
+              <div class="extra-top"><span>Extra n.º 04</span><strong class="extra-price">+120,00 €</strong></div>
+              <div class="extra-name">Dos enchufes adicionales en la isla</div>
+              <div class="extra-ok">Aprobado por el cliente · WhatsApp</div>
+            </div>
+          </div>
+        </div>
       </section>
 
-      <!-- SCENE 2: OBRA CLARA -->
-      <section class="scene" id="scene-2" aria-label="Obra Clara">
-        <img class="layer z-scene" id="s2-scene" src="assets/layers/s2-scene-3840.webp" alt="Interior de vivienda reformada con luz natural">
-        <img class="layer z-mid" id="s2-mid" src="assets/layers/s2-mid-3840.webp" alt="Mobiliario de roble en espacio reformado">
-        <img class="layer z-near" id="s2-near" src="assets/layers/s2-near-3840.webp" alt="" aria-hidden="true">
+      <!-- ==================== ESCENA 2: OBRA CLARA (0.16 -> 0.42) ==================== -->
+      <section class="scene scene-paper" id="scene-2" aria-label="Obra Clara">
+        <div class="layer z-scene paper-grid warm-tint" id="s2-scene">
+          <img class="paper-photo-tint" src="assets/layers/s2-scene-3840.webp" alt="" aria-hidden="true">
+        </div>
+        <div class="layer z-mid prod-stage right-stage" id="s2-mid">
+          <div class="device-frame">
+            <div class="device-bar"><span></span><span></span><span></span><em>enercoruna.com/obra-clara</em></div>
+            <img src="assets/brand/obra-clara.webp" alt="Obra Clara: seguimiento de obra con extras aprobados">
+          </div>
+        </div>
+        <div class="layer z-near prod-near right-near" id="s2-near">
+          <div class="float-badge">
+            <strong>30 días gratis</strong>
+            <span>Sin tarjeta · sin permanencia · fundador 29 €/mes</span>
+          </div>
+        </div>
       </section>
 
-      <!-- SCENE 3: NIVELA -->
-      <section class="scene" id="scene-3" aria-label="Nivela">
-        <img class="layer z-scene" id="s3-scene" src="assets/layers/s3-scene-3840.webp" alt="Edificio contemporáneo de vidrio y hormigón bajo cielo limpio">
-        <img class="layer z-mid" id="s3-mid" src="assets/layers/s3-mid-3840.webp" alt="Estructura arquitectónica de hormigón">
-        <img class="layer z-near" id="s3-near" src="assets/layers/s3-near-3840.webp" alt="" aria-hidden="true">
+      <!-- ==================== ESCENA 3: ATIEMPO (0.36 -> 0.62) ==================== -->
+      <section class="scene scene-navy" id="scene-3" aria-label="Atiempo">
+        <div class="layer z-scene navy-grid" id="s3-scene">
+          <img class="navy-photo-tint" src="assets/layers/s4-scene-3840.webp" alt="" aria-hidden="true">
+        </div>
+        <div class="layer z-mid prod-stage left-stage" id="s3-mid">
+          <div class="device-frame dark-frame">
+            <div class="device-bar dark-bar"><span></span><span></span><span></span><em>atiempo.enercoruna.com</em></div>
+            <img src="assets/brand/atiempo.webp" alt="Atiempo: recuperación del IVA de facturas impagadas">
+          </div>
+        </div>
+        <div class="layer z-near prod-near left-near" id="s3-near">
+          <div class="float-badge dark-badge">
+            <strong>Art. 80 Ley IVA · Ley 3/2004</strong>
+            <span>Avisos de plazos (6 meses / 1 año) + 40 € de recargo</span>
+          </div>
+        </div>
       </section>
 
-      <!-- SCENE 4: ATIEMPO -->
-      <section class="scene" id="scene-4" aria-label="Atiempo">
-        <img class="layer z-scene" id="s4-scene" src="assets/layers/s4-scene-3840.webp" alt="Fachada metálica contemporánea al anochecer">
-        <img class="layer z-mid" id="s4-mid" src="assets/layers/s4-mid-3840.webp" alt="Arco metálico arquitectónico nocturno">
-        <img class="layer z-near" id="s4-near" src="assets/layers/s4-near-3840.webp" alt="" aria-hidden="true">
+      <!-- ==================== ESCENA 4: NIVELA + PRESUPUESTADOR + METROOBRA (0.56 -> 0.82) ==================== -->
+      <section class="scene scene-paper" id="scene-4" aria-label="Nivela y ecosistema de apps">
+        <div class="layer z-scene paper-grid" id="s4-scene">
+          <img class="paper-photo-tint" src="assets/layers/s3-scene-3840.webp" alt="" aria-hidden="true">
+        </div>
+        <div class="layer z-mid prod-stage right-stage" id="s4-mid">
+          <div class="device-frame">
+            <div class="device-bar"><span></span><span></span><span></span><em>nivela.enercoruna.com</em></div>
+            <img src="assets/brand/nivela.webp" alt="Nivela: transparencia salarial RD-ley 39/2026">
+          </div>
+        </div>
+        <div class="layer z-near prod-near right-near" id="s4-near">
+          <div class="mini-apps-stack">
+            <a class="mini-app-card" href="https://presupuestador.enercoruna.com/" target="_blank" rel="noopener">
+              <strong>Presupuestador</strong>
+              <span>Dictas partidas y envías PDF por WhatsApp · 3 gratis</span>
+            </a>
+            <a class="mini-app-card" href="https://www.enercoruna.com/" target="_blank" rel="noopener">
+              <strong>MetroObra</strong>
+              <span>Pintura, suelos y azulejos por habitación · 3 usos gratis</span>
+            </a>
+          </div>
+        </div>
       </section>
 
-      <!-- SCENE 5: WEBS RÁPIDAS Y CONTACTO EN A CORUÑA -->
-      <section class="scene" id="scene-5" aria-label="Webs y contacto en A Coruña">
-        <img class="layer z-scene" id="s5-scene" src="assets/layers/s5-scene-3840.webp" alt="La Marina de A Coruña con sus galerías sobre el puerto">
-        <img class="layer z-mid" id="s5-mid" src="assets/layers/s5-mid-3840.webp" alt="Acantilado granítico de la costa coruñesa">
-        <img class="layer z-near" id="s5-near" src="assets/layers/s5-near-3840.webp" alt="" aria-hidden="true">
+      <!-- ==================== ESCENA 5: WEBS A MEDIDA, PRECIOS Y JORGE EN A CORUÑA (0.76 -> 1.00) ==================== -->
+      <section class="scene scene-paper" id="scene-5" aria-label="Webs a medida, precios y contacto">
+        <div class="layer z-scene paper-grid" id="s5-scene">
+          <img class="paper-photo-tint" src="assets/layers/s5-scene-3840.webp" alt="" aria-hidden="true">
+        </div>
+        <div class="layer z-mid finale-mid" id="s5-mid">
+          <img class="marina-strip" src="assets/layers/s5-mid-3840.webp" alt="" aria-hidden="true">
+        </div>
+        <div class="layer z-near" id="s5-near"></div>
       </section>
 
-      <!-- ONE-WAY PHYSICAL TRANSITION WIPES -->
-      <img class="layer z-wipe" id="wipe-1" src="assets/layers/w1-col-3840.webp" alt="" aria-hidden="true">
-      <img class="layer z-wipe" id="wipe-2" src="assets/layers/w2-beam-3840.webp" alt="" aria-hidden="true">
-      <img class="layer z-wipe" id="wipe-3-l" src="assets/layers/w3-door-l-3840.webp" alt="" aria-hidden="true">
-      <img class="layer z-wipe" id="wipe-3-r" src="assets/layers/w3-door-r-3840.webp" alt="" aria-hidden="true">
+      <!-- Transiciones físicas sutiles en paleta Ener Coruña -->
+      <div class="wipe-panel wipe-cobalt" id="wipe-1" aria-hidden="true"></div>
+      <div class="wipe-panel wipe-navy" id="wipe-2" aria-hidden="true"></div>
+      <div class="wipe-panel wipe-paper" id="wipe-3" aria-hidden="true"></div>
     </div>
 
-    <!-- STORY COPY BEATS (anchored cleanly in calm open pockets) -->
-    <div class="copy-layer" aria-live="polite">
+    <!-- ==================== CAPA EDITORIAL (COPY REAL DE ENERCORUNA.COM) ==================== -->
+    <div class="copy-layer">
 
-      <article class="beat beat-light beat-left" id="beat-2">
-        <h2 data-qa-label="s2-h2">Cobra cada extra de obra sin perseguir WhatsApps</h2>
-        <p data-qa-label="s2-body">Obra Clara reúne avances diarios, extras aprobados y cobros en un enlace claro para tu cliente. Creado para empresas de reformas con 30 días de prueba sin permanencia.</p>
+      <!-- Beat 1: Hero Cover -->
+      <article class="beat beat-hero active" id="beat-1">
+        <img class="hero-brand-mark" src="assets/brand/ener-lockup-light.svg" alt="Ener Coruña" height="28">
+        <h1 class="hero-h1">El papeleo te come las tardes. <span class="cobalt">Nosotros te las devolvemos.</span></h1>
+        <p class="hero-lead">Con Obra Clara, tu cliente aprueba cada extra en su móvil antes de que lo hagas. Al facturar, nada que discutir.</p>
         <div class="beat-actions">
-          <a href="https://seguimiento.enercoruna.com" target="_blank" rel="noopener" class="btn btn-dark" data-qa-label="s2-cta-demo">Abrir demo de Obra Clara</a>
-          <button type="button" class="btn btn-outline-dark" data-open-modal="obra" data-qa-label="s2-cta-info">Ver condiciones</button>
+          <a href="https://seguimiento.enercoruna.com" target="_blank" rel="noopener" class="btn btn-cobalt">Probar Obra Clara gratis</a>
+          <a href="https://www.enercoruna.com/webs-de-ejemplo" target="_blank" rel="noopener" class="btn btn-outline">Ver las 17 demos</a>
+        </div>
+        <p class="hero-note">30 días gratis · sin tarjeta · sin permanencia · precio fundador 29 €/mes</p>
+      </article>
+
+      <!-- Beat 2: Obra Clara -->
+      <article class="beat beat-left" id="beat-2">
+        <div class="tag-pill">Obra Clara · Reformas y construcción</div>
+        <h2>Presupuestos y extras aprobados desde WhatsApp</h2>
+        <p>Controla obras, fotos de avance, aprobación de extras por enlace único sin que tu cliente instale nada, presupuestos en PDF y exportación a Excel.</p>
+        <ul class="check-list">
+          <li>Cliente sin app ni registro</li>
+          <li>Extras aprobados antes de ejecutar</li>
+          <li>Precio fundador 29 €/mes (30 días gratis)</li>
+        </ul>
+        <div class="beat-actions">
+          <a href="https://seguimiento.enercoruna.com" target="_blank" rel="noopener" class="btn btn-cobalt">Abrir demo de Obra Clara</a>
+          <button type="button" class="btn btn-outline" data-open-modal="contacto" data-topic="Prueba 30 días de Obra Clara">Pedir cuenta gratis</button>
         </div>
       </article>
 
-      <article class="beat beat-light beat-right" id="beat-3">
-        <h2 data-qa-label="s3-h2">Cumple el RD-ley 39/2026 en minutos, no en meses</h2>
-        <p data-qa-label="s3-body">Nivela prepara tus ofertas con retribución inicial conforme a la norma y controla el plazo máximo de dos meses para responder por escrito a cualquier solicitud salarial.</p>
+      <!-- Beat 3: Atiempo (Dark Navy) -->
+      <article class="beat beat-right beat-on-dark" id="beat-3">
+        <div class="tag-pill tag-ice">Atiempo · Impagos y recuperación de IVA</div>
+        <h2>Cuando un cliente no paga, el IVA ya lo adelantaste</h2>
+        <p>Atiempo calcula cuánto puedes recuperar, te avisa antes de que cierre el plazo legal (6 meses pymes / 1 año resto) y prepara la factura rectificativa y reclamación.</p>
+        <ul class="check-list dark-checks">
+          <li>Alertas antes de perder plazos del art. 80 Ley IVA</li>
+          <li>Cálculo automático de intereses B2B y 40 € de recargo</li>
+          <li>14 días de prueba gratis</li>
+        </ul>
         <div class="beat-actions">
-          <button type="button" class="btn btn-dark" data-open-modal="acceso" data-topic="Acceso anticipado a Nivela (RD-ley 39/2026)" data-qa-label="s3-cta">Solicitar acceso a Nivela</button>
+          <a href="https://atiempo.enercoruna.com" target="_blank" rel="noopener" class="btn btn-ice">Ver Atiempo</a>
+          <button type="button" class="btn btn-outline-light" data-open-modal="contacto" data-topic="Consulta sobre Atiempo">Preguntar por WhatsApp</button>
         </div>
       </article>
 
-      <article class="beat beat-dark beat-left" id="beat-4">
-        <h2 data-qa-label="s4-h2">No pierdas ni un euro de IVA por llegar tarde</h2>
-        <p data-qa-label="s4-body">Atiempo vigila tus facturas vencidas, te avisa antes de los plazos del artículo 80 de la Ley del IVA y calcula los intereses de demora B2B de la Ley 3/2004.</p>
+      <!-- Beat 4: Nivela + Presupuestador + MetroObra -->
+      <article class="beat beat-left" id="beat-4">
+        <div class="tag-pill">Nivela · Transparencia salarial RD-ley 39/2026</div>
+        <h2>Cumple sin papeleo y presupuesta desde el móvil</h2>
+        <p>Nivela deja al día tus ofertas con retribución inicial y controla el plazo de 2 meses (14 días gratis). Y con Presupuestador y MetroObra resuelves partidas y materiales en minutos.</p>
+        <ul class="check-list">
+          <li>Nivela: checklist práctico RD-ley 39/2026</li>
+          <li>Presupuestador: 3 presupuestos gratis sin registro</li>
+          <li>6 herramientas gratis: Hucha IVA, Precio/hora, Turnos y más</li>
+        </ul>
         <div class="beat-actions">
-          <button type="button" class="btn btn-light" data-open-modal="acceso" data-topic="Lista prioritaria de Atiempo (impagos e IVA)" data-qa-label="s4-cta">Apuntarme a Atiempo</button>
+          <a href="https://nivela.enercoruna.com" target="_blank" rel="noopener" class="btn btn-cobalt">Ver Nivela</a>
+          <button type="button" class="btn btn-outline" data-open-modal="herramientas">Ver las 6 herramientas gratis</button>
         </div>
       </article>
 
-      <article class="beat beat-light beat-center" id="beat-5">
-        <h2 data-qa-label="s5-h2">Software propio y webs que convierten en A Coruña</h2>
-        <p data-qa-label="s5-body">Hablas directo con el equipo, sin intermediarios ni permanencias. Revisamos tu web actual, tu velocidad móvil y tu SEO local y te devolvemos un plan claro en menos de 24 horas.</p>
-        <div class="beat-actions">
-          <button type="button" class="btn btn-dark" data-open-modal="acceso" data-topic="Revisión web y SEO local en A Coruña" data-qa-label="s5-cta-rev">Pedir revisión de mi web</button>
-          <a href="mailto:jorge@enercoruna.com?subject=Consulta%20Ener%20Coru%C3%B1a" class="btn btn-outline-dark" data-qa-label="s5-cta-mail">Escribir a jorge@enercoruna.com</a>
+      <!-- Beat 5: Webs a medida, Precios cerrados y Jorge en A Coruña -->
+      <article class="beat beat-finale" id="beat-5">
+        <div class="tag-pill">Jorge, de A Coruña · Precios cerrados, IVA incluido</div>
+        <h2>Webs a medida, 17 demos abiertas y trato directo</h2>
+        <p class="finale-lead">Hago cada herramienta y cada web yo mismo. Te enseño una demo con los datos de tu negocio antes de decidir, sin comerciales ni permanencias.</p>
+
+        <div class="price-grid">
+          <div class="price-card">
+            <div class="price-name">Web Esencial</div>
+            <div class="price-val">390 €</div>
+            <div class="price-desc">Pago único · hasta 5 páginas en 48 h · hosting y dominio 1.er año.</div>
+          </div>
+          <div class="price-card">
+            <div class="price-name">Google y Maps</div>
+            <div class="price-val">350 €</div>
+            <div class="price-desc">Una sola vez · ficha optimizada para captar clientes locales.</div>
+          </div>
+          <div class="price-card featured">
+            <div class="price-name">Sistema Completo</div>
+            <div class="price-val">1.000 €</div>
+            <div class="price-desc">Web a medida + Google y Maps + Obra Clara conectada.</div>
+          </div>
+          <div class="price-card">
+            <div class="price-name">Obra Clara (app)</div>
+            <div class="price-val">29 €/mes</div>
+            <div class="price-desc">Precio fundador (10 primeras cuentas) · 30 días gratis sin tarjeta.</div>
+          </div>
         </div>
-        <address class="studio-address" data-qa-label="s5-address">Rúa Santiago Rey Fernández Latorre, 120, A Coruña</address>
+
+        <div class="beat-actions finale-actions">
+          <button type="button" class="btn btn-cobalt" data-open-modal="contacto" data-topic="Quiero una demo con los datos de mi negocio">Escribir por WhatsApp</button>
+          <a href="https://www.enercoruna.com/webs-de-ejemplo" target="_blank" rel="noopener" class="btn btn-outline">Ver las 17 webs de ejemplo</a>
+          <a href="mailto:jorge@enercoruna.com" class="btn btn-outline">jorge@enercoruna.com</a>
+        </div>
+        <address class="studio-address">Ener Coruña · A Coruña · WhatsApp +34 608 17 60 24 · jorge@enercoruna.com</address>
       </article>
 
     </div>
+
+    <!-- Indicador discreto de progreso vertical -->
+    <div class="scroll-rail" aria-hidden="true"><div class="scroll-thumb" id="scroll-thumb"></div></div>
   </main>
 
   <div id="scroll-track" aria-hidden="true"></div>
 
-  <!-- MODAL: OBRA CLARA -->
-  <dialog id="modal-obra" class="modal">
+  <!-- MODAL: 6 HERRAMIENTAS GRATIS -->
+  <dialog id="modal-herramientas" class="modal">
     <div class="modal-head">
-      <h3>Obra Clara para empresas de reformas</h3>
+      <h3>Seis herramientas gratis, sin registro</h3>
       <button type="button" class="modal-close" data-close-modal aria-label="Cerrar">×</button>
     </div>
-    <p>Cada obra tiene su enlace único para el cliente. Sin registro libre: creamos la cuenta de tu empresa y empiezas a enviar avances, extras y cobros desde el móvil el mismo día.</p>
-    <ul class="modal-list">
-      <li>Prueba gratuita de 30 días sin permanencia</li>
-      <li>Cuenta fundadora desde 29 €/mes</li>
-      <li>Presupuestos en PDF y exportación a Excel incluidos</li>
-    </ul>
-    <div class="modal-actions">
-      <a href="https://seguimiento.enercoruna.com" target="_blank" rel="noopener" class="btn btn-dark">Probar la demo pública</a>
-      <button type="button" class="btn btn-outline-dark" data-open-modal="acceso" data-topic="Alta de prueba 30 días en Obra Clara">Pedir cuenta de prueba</button>
+    <p>Utilidades gratuitas de verdad en enercoruna.com para autónomos y pymes:</p>
+    <div class="tools-grid">
+      <a href="https://www.enercoruna.com/" target="_blank" rel="noopener"><strong>Ficha de Google</strong><span>Mejora tu ficha paso a paso</span></a>
+      <a href="https://www.enercoruna.com/" target="_blank" rel="noopener"><strong>Cuadrante de turnos</strong><span>Tu cuadrante semanal en minutos</span></a>
+      <a href="https://www.enercoruna.com/" target="_blank" rel="noopener"><strong>Registro de jornada</strong><span>Registro horario sin líos</span></a>
+      <a href="https://www.enercoruna.com/" target="_blank" rel="noopener"><strong>Hucha de IVA e IRPF</strong><span>Aparta lo que no es tuyo</span></a>
+      <a href="https://www.enercoruna.com/" target="_blank" rel="noopener"><strong>Precio por hora</strong><span>Cuánto cobrar para que salga</span></a>
+      <a href="https://www.enercoruna.com/" target="_blank" rel="noopener"><strong>Libro de kilómetros</strong><span>Desplazamientos deducibles</span></a>
     </div>
   </dialog>
 
-  <!-- MODAL: ACCESO / CONTACTO -->
-  <dialog id="modal-acceso" class="modal">
+  <!-- MODAL: CONTACTO WHATSAPP / EMAIL -->
+  <dialog id="modal-contacto" class="modal">
     <div class="modal-head">
-      <h3 id="modal-acceso-title">Hablar con Ener Coruña</h3>
+      <h3 id="modal-title">Cuéntanos qué necesita tu negocio</h3>
       <button type="button" class="modal-close" data-close-modal aria-label="Cerrar">×</button>
     </div>
-    <p>Respuesta el mismo día laborable desde A Coruña. Sin comerciales ni rodeos.</p>
+    <p>Rellena esto y se abre WhatsApp con tu mensaje ya escrito (o envíalo por email). Hablas directamente con Jorge en A Coruña.</p>
     <form id="contact-form" class="modal-form">
       <label>
-        Tema
-        <input type="text" id="f-topic" name="topic" value="Revisión web y SEO local" required>
+        Tu nombre
+        <input type="text" id="f-name" placeholder="Ej. Carlos" required>
       </label>
       <label>
-        Tu nombre o empresa
-        <input type="text" id="f-name" name="name" placeholder="Ej. Reformas Atlántico" required>
+        Tu sector
+        <select id="f-sector">
+          <option value="Reformas">Reformas</option>
+          <option value="Instalaciones">Instalaciones</option>
+          <option value="Clínicas">Clínicas</option>
+          <option value="Talleres">Talleres</option>
+          <option value="Otro sector / autónomo o pyme">Otro sector / autónomo o pyme</option>
+        </select>
       </label>
       <label>
-        Correo o teléfono
-        <input type="text" id="f-contact" name="contact" placeholder="nombre@empresa.es" required>
-      </label>
-      <label>
-        Cuéntanos brevemente qué necesitas
-        <textarea id="f-msg" name="msg" rows="3" placeholder="Web actual, volumen de obras o consulta sobre Nivela / Atiempo"></textarea>
+        ¿Qué necesitas?
+        <textarea id="f-msg" rows="3" placeholder="Obra Clara, Atiempo, Nivela o una web a medida"></textarea>
       </label>
       <div class="modal-actions">
-        <button type="submit" class="btn btn-dark">Enviar solicitud</button>
-        <button type="button" class="btn btn-outline-dark" data-close-modal>Cancelar</button>
+        <button type="submit" class="btn btn-cobalt">Enviar por WhatsApp</button>
+        <button type="button" id="btn-send-mail" class="btn btn-outline">Prefiero escribir un email</button>
       </div>
-      <p id="form-status" class="form-status" hidden></p>
     </form>
   </dialog>
 
